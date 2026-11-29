@@ -33,8 +33,8 @@ C'est un utilitaire pour ouvrir un fichier Excel de **bon de débit**, l’affic
 
 ## Prérequis
 
-- l' application **Apk4Tag** : https://github.com/DevSELECT86/Apk4Tag
-- l' application **File Manager Plus** : https://play.google.com/store/apps/details?id=com.alphainventor.filemanager&hl=fr
+- l'application **Apk4Tag** doit être installée : https://github.com/DevSELECT86/Apk4Tag
+- l'application **File Manager Plus** doit être installée : https://play.google.com/store/apps/details?id=com.alphainventor.filemanager&hl=fr
 
 
 ## Utilisation
