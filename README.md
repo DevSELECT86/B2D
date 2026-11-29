@@ -1,5 +1,7 @@
 # B2D – ExcelClosedXML (APK Android)
 
+![Capture d'écran de l'application](<Screenshot_20261129-222519_B2D.jpg>)
+
 Application .NET MAUI Android créé pour la Steco Industries pour ouvrir un fichier Excel de **bon de débit**, l’afficher en grille interactive, modifier des zones de cellules, puis sauvegarder les changements (localement ou via SMB).
 
 ## Fonctionnalités
