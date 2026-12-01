@@ -63,5 +63,5 @@ Application .NET MAUI Android créé pour la Steco Industries pour ouvrir un fic
 
 2- Une feuille par document excel avec la cellule COUPER toujours être en G7, c’est la référence.
 
-3- Il faut absolument mettre les fichiers de traçage dans le dossier fichiers collé au document excel.
+3- Il faut absolument mettre les fichiers de traçage dans le dossier ## fichiers ## collé au document excel.
 
