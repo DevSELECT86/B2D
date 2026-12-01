@@ -52,3 +52,16 @@ Application .NET MAUI Android créé pour la Steco Industries pour ouvrir un fic
 
 - Le format `.xls` n’est pas supporté (conversion en `.xlsx` requise).
 - L’application est orientée usage Android/APK.
+
+
+## Les 3 règles à respecter pour les préparateurs
+
+1- Le nom du fichier de traçage doit avoir exactement le même que le nom dans le bon (.xlsx) mais sans le format de fichier (.tag, .pdf...). L'application recherchera les .tag puis les autres formats (.dxf, .pdf, .png...) et enfin le même nom avec «-» additionné d’un suffixe en format de fichiers (.tag, .dxf, .pdf, .png...). Exemple :
+-	12n153.tag puis
+-	12n153.dxf… 12n153.png… 12n153.pdf… puis
+-	12n153-xxxxxx.tag… 12n153-xxxxxx.dxf… 12n153-xxxxxx.png…	
+
+2- Une feuille par document excel avec la cellule COUPER toujours être en G7, c’est la référence.
+
+3- Il faut absolument mettre les fichiers de traçage dans le dossier fichiers collé au document excel.
+
