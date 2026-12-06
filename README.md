@@ -2,6 +2,11 @@
 
 ![Capture d'écran de l'application](<B2D.png>)
 
+
+https://github.com/user-attachments/assets/71e81ab3-60cc-4264-9d72-4659385d3804
+
+
+
 Application .NET MAUI Android créé pour la Steco Industries pour ouvrir un fichier Excel de **bon de débit**, l’afficher en grille interactive, modifier des zones de cellules, puis sauvegarder les changements (localement ou via SMB).
 
 ## Fonctionnalités
